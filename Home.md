@@ -1,16 +1,21 @@
 # Rnet Wiki
 
-## Terminal commands:
-
+## Terminal commands
     c#  
 Connects to client #
-    exit - closes the program
+    exit  
+Closes the program
 
 ## Client commands
-
-    c - Connect to a storage
-    dc - disconnect from a storage
-    term - disconnect from the client and return to the terminal
-    mem - display the content of the memory
-    ls - list the files of the connected storage
-    dl - download a file
+    c  
+Connect to a storage
+    dc  
+Disconnect from a storage
+    term  
+Disconnect from the client and return to the terminal
+    mem  
+Display the content of the memory
+    ls  
+List the files of the connected storage
+    dl  
+Download a file
