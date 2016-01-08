@@ -2,7 +2,8 @@
 
 ## Terminal commands:
 
-    c# - Connects to client #
+    c#  
+Connects to client #
     exit - closes the program
 
 ## Client commands
